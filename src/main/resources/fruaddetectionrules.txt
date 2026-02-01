@@ -1,0 +1,3 @@
+A transaction is considered high risk if it originates from Oakhaven, Shadowreach, Veridiania, or Frostholm.
+Any transaction exceeding an amount of 10000 should be flagged as high amount.
+Transactions occurring between 11 PM (23:00) and 6 AM (06:00) are considered to have odd timing.
